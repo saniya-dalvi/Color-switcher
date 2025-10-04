@@ -1,0 +1,33 @@
+h1{
+    text-align: center;
+}
+
+.container{
+    text-align: center;
+}
+.button{
+  height: 200px;
+  width: 200px;
+  border: 2px solid black;
+  display: inline-block;
+  margin: 10px;
+  align-items: center;
+  
+}
+
+#pink{
+    background-color: palevioletred;
+}
+#blue{
+    background-color: blue;
+}
+#green{
+    background-color: green;
+}
+#yellow{
+    background-color: yellow;
+} 
+
+h2{
+    text-align: center;
+}
